@@ -23,6 +23,6 @@ We may update this policy at any time. Changes will be reflected on this
 page with an updated effective date.
 
 ## Contact
-📧 sergej.klepikov.96@gmail.com
+📧 bossautoukraine@gmail.com
 
 *Effective date: December 4, 2026*
